@@ -11,14 +11,19 @@ public class LeapYearTest {
     private LeapYear leapYear;
 
     @Test
-    @DisplayName("Throws Illegal Argument Exception when year is less than zero.")
+    @DisplayName(
+        "Throws Illegal Argument Exception when year is less than zero."
+    )
     void testIsLeapYear_negativeYear_throwsIllegalArgumentException() {
         //Assign
         int testYear = -2000;
         leapYear = new LeapYear(testYear);
         
         //Act & Assert
-        assertThrows(IllegalArgumentException.class, () -> leapYear.isLeapYear());
+        assertThrows(
+            IllegalArgumentException.class,
+            () -> leapYear.isLeapYear()
+        );
     }
 
     @Test
