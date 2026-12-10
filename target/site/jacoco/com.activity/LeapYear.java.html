@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>LeapYear.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">leapyear-activity</a> &gt; <a href="index.source.html" class="el_package">com.activity</a> &gt; <span class="el_source">LeapYear.java</span></div><h1>LeapYear.java</h1><pre class="source lang-java linenums">package com.activity;
+
+/**
+ * The class that determines if a given year is a leap year or 
+ * not based on the following criteria: 
+ * A year is a leap year if it is divisible by 4. 
+ * However, a year is not a leap year if it is divisible by 100 
+ * unless it is also divisible by 400.
+ * 
+ * NOTE: Do NOT edit anything in this program.
+ */
+public class LeapYear {
+
+    private int year;
+
+<span class="fc" id="L16">    public LeapYear(int year) {</span>
+<span class="fc" id="L17">        this.year = year;</span>
+<span class="fc" id="L18">    }</span>
+
+    public boolean isLeapYear() {
+<span class="fc bfc" id="L21" title="All 2 branches covered.">        if (year &lt; 0) {</span>
+<span class="fc" id="L22">            throw new IllegalArgumentException(&quot;Year cannot be negative&quot;);</span>
+        }
+<span class="fc bfc" id="L24" title="All 6 branches covered.">        return (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0));</span>
+    }
+
+    /**
+     * Do not include the main() in your JUnit test cases. 
+     * You may use the sample inputs for your JUnit test cases.
+     */
+    public static void main(String[] args) {
+        // Test case 1: Divisible by 400, hence leap year
+<span class="nc" id="L33">        LeapYear leapYear1 = new LeapYear(2000);</span>
+        // Output: true
+<span class="nc" id="L35">        System.out.println(leapYear1.isLeapYear()); </span>
+
+        // Test case 2: Divisible by 100, but not by 400, 
+        // hence not a leap year
+<span class="nc" id="L39">        LeapYear leapYear2 = new LeapYear(1900);</span>
+        // Output: false
+<span class="nc" id="L41">        System.out.println(leapYear2.isLeapYear()); </span>
+
+        // Test case 3: Divisible by 4, but not by 100, hence leap year
+<span class="nc" id="L44">        LeapYear leapYear3 = new LeapYear(2016);</span>
+        // Output: true
+<span class="nc" id="L46">        System.out.println(leapYear3.isLeapYear()); </span>
+
+        // Test case 4: Not divisible by 4, hence not a leap year
+<span class="nc" id="L49">        LeapYear leapYear4 = new LeapYear(2017);</span>
+        // Output: false
+<span class="nc" id="L51">        System.out.println(leapYear4.isLeapYear()); </span>
+<span class="nc" id="L52">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>
