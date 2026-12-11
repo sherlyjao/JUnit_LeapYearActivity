@@ -1,4 +1,4 @@
-# Created at 2026-12-10T16:42:21.795
+# Created at 2026-12-11T13:36:40.274
 Boot Manifest-JAR contains absolute paths in classpath 'D:\Project\JUnit\JUnit_Activity\leapyear-activity\target\test-classes'
 Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
 'other' has different root
